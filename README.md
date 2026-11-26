@@ -50,7 +50,8 @@ Bot games, game history, openings repertoire, settings and app preferences are s
 
 ## Retention and deletion
 
-Cloud data is kept while your account exists. To delete your account and all cloud data, email us at [адрес] from the email linked to your Apple ID, or include your user ID — we will delete it within 30 days. Deleting the app removes all local data.
+Cloud data is kept while your account exists. To delete your account and all cloud data, email us at memotronika@gmail.com
+ from the email linked to your Apple ID, or include your user ID — we will delete it within 30 days. Deleting the app removes all local data.
 
 ## Children
 
